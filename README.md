@@ -17,11 +17,11 @@ The extension modifies visible text on webpages based on predefined rules. It hi
 
 If you experience any issues or have questions, please contact:
 
-📧 [your@email.com](mailto:your@email.com)
+scheidl.max@gmail.com
 
 ## Privacy
 
 This app does not collect, store, or share any personal data.
 
 For more information, see the Privacy Policy:
-https://your-privacy-url.com
+https://scheidlinger.github.io/resist-and-detox-privacy/
